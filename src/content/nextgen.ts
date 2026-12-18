@@ -26,6 +26,8 @@ export const nextgen = {
   lede:
     "A degree gets you started. This is the part that gets you hired: practical software, AI tools and the English to interview in.",
   phone: { display: "89786 76960", tel: "+918978676960" },
+  /** NextGen's own site, where every course is listed with its original poster. */
+  site: { href: "https://nextgenaitraininginstitute.com/", display: "nextgenaitraininginstitute.com" },
 } as const;
 
 /**
