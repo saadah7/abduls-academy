@@ -26,6 +26,8 @@ export const nextgen = {
   lede:
     "A degree gets you started. This is the part that gets you hired: practical software, AI tools and the English to interview in.",
   phone: { display: "89786 76960", tel: "+918978676960" },
+  /** NextGen's own site, where every course is listed with its original poster. */
+  site: { href: "https://nextgenaitraininginstitute.com/", display: "nextgenaitraininginstitute.com" },
 } as const;
 
 /**
@@ -62,7 +64,8 @@ export const skillsProgramme = {
   wasPrice: "₹4,999",
   duration: "30 days",
   /** Saad, 2026-09-16: "the 999rs course starts on 1st of evert month, duration is 30 days". */
-  startsOn: "the 1st of every month",
+  /** @abdulsacademy reel of 20 Nov 2026: "New batches start on the 1st and 7th of every month." */
+  startsOn: "the 1st and 7th of every month",
   skills: [
     { label: "MS Office", mark: "office" },
     { label: "Advanced Excel", mark: "excel" },

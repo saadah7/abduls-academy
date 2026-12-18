@@ -11,6 +11,7 @@ import { Mark } from "@/components/ui/Mark";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { BrandIcon } from "@/components/ui/BrandIcon";
+import { CollegeVisits } from "@/components/sections/CollegeVisits";
 import {
   careerCourses,
   nextgen,
@@ -115,6 +116,8 @@ export function NextGen() {
             </article>
           ))}
         </Reveal>
+
+        <CollegeVisits />
 
         <Reveal>
           <p className="note note--center" style={{ marginTop: "var(--sp-8)" }}>
