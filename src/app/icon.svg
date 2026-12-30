@@ -2,7 +2,7 @@
   <!--
     The academy's mark is a wordmark on a blue plate, so it has no glyph of its
     own. Rather than draw a lookalike serif A, this path is the real 'A' from
-    ABDUL'S in public/logo.png: the glyph was lifted out at its own 46x39,
+    ABDUL'S in the logo used until 2026-12-30: the glyph was lifted out at its own 46x39,
     supersampled, contour-traced, simplified to the two paths below, and set on
     the plate colour sampled from the same file. favicon.ico and apple-icon.png
     were rasterised from these same paths, so all three agree. When the vector

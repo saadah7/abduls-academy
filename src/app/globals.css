@@ -540,14 +540,14 @@ a:hover > .more svg {
 }
 
 .mark img {
-  height: 28px;
+  height: 40px;
   width: auto;
   display: block;
 }
 
 @media (max-width: 420px) {
   .mark img {
-    height: 24px;
+    height: 36px;
   }
 }
 
@@ -880,7 +880,8 @@ a:hover > .more svg {
 }
 
 .hero-card-logo[data-shape="wide"] .mark-img {
-  height: 34px;
+  height: 48px;
+  margin-left: 0;
 }
 
 .hero-card-title {
@@ -1707,7 +1708,7 @@ a:hover > .more svg {
 }
 
 .ftr .mark img {
-  height: 28px;
+  height: 40px;
 }
 
 /* the contact column: address and hours above the links, all one block */

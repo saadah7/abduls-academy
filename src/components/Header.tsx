@@ -127,10 +127,10 @@ export function Header() {
           <div className="mast">
             <a className="mark" href={route("/")} aria-label={`${site.name}, home`}>
               {/*
-                Re-sourced at 858x152 from the academy's own result posters.
+                The academy's updated plate, supplied by the client on 2026-12-30.
                 TODO: replace with the vector mark once Abdul sends it.
               */}
-              <Image src={asset("/logo.png")} alt={site.name} width={858} height={152} priority />
+              <Image src={asset("/logo.png")} alt={site.name} width={1016} height={238} priority />
             </a>
 
             <nav className="nav" aria-label="Primary">

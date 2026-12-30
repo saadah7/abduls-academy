@@ -129,7 +129,7 @@ export function Footer() {
 
         <div className="ftr-base">
           <a className="mark" href={route("/")} aria-label={`${site.name}, home`}>
-            <Image src={asset("/logo.png")} alt={site.name} width={858} height={152} />
+            <Image src={asset("/logo.png")} alt={site.name} width={1016} height={238} />
           </a>
           <ul className="ftr-legal">
             {legalDocs.map((d) => (
