@@ -94,7 +94,7 @@ export const marks = {
   tsche: { src: "/logos/tsche.png", alt: "Telangana State Council of Higher Education", w: 128, h: 128 },
 
   // the two academies
-  abduls: { src: "/logo.png", alt: "Abdul's Academy", w: 858, h: 152 },
+  abduls: { src: "/logo.png", alt: "Abdul's Academy", w: 1016, h: 238 },
   // Flat RGB with no alpha: every corner pixel is #fefefe, and the artwork
   // carries a 12% white margin of its own (see .hero-card-logo). The footer
   // tiles it and the hero oversizes it to absorb that margin; `ground` is what
